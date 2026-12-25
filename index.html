@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF Lens Studio — Legal & App Information</title>
+  <style>
+    :root {
+      --bg: #0f1320;
+      --card: #181e2f;
+      --border: #273049;
+      --text: #f3f5fc;
+      --muted: #9aa5c4;
+      --accent: #4c6ef5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      transition: border-color 0.2s ease;
+    }
+    a.card:hover { border-color: var(--accent); }
+    .card strong { display: block; font-size: 16px; margin-bottom: 4px; }
+    .card span { font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>PDF Lens Studio</h1>
+      <p>Fast on-device PDF editing, smart document scanning, KYC ID layout, compression, signing, and QR utilities (Package: <code>com.pdflens.studio</code>).</p>
+      <p>Support: <a href="mailto:contact.future.m@gmail.com" style="color: #748ffc;">contact.future.m@gmail.com</a></p>
+    </div>
+    <div class="links">
+      <a class="card" href="./privacy.html">
+        <strong>Privacy Policy</strong>
+        <span>How PDF Lens handles documents, permissions, and Google AdMob.</span>
+      </a>
+      <a class="card" href="./terms.html">
+        <strong>Terms &amp; Conditions</strong>
+        <span>Usage terms, local password responsibility, and disclaimers.</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
